@@ -1,0 +1,8 @@
+name=Back Nine
+id=BackNineScenario
+require=GolfCartB42
+modversion=1.0.0
+versionMin=42.0.0
+poster=backnine_poster.png
+icon=backnine_icon.png
+description=A lightweight Build 42 challenge scenario starting on the back nine with your golf cart, a club in the rack, and the boys nowhere to be found.

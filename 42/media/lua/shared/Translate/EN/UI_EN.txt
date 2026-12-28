@@ -1,0 +1,4 @@
+UI_EN = {
+    UI_BackNine_Title = "The Back Nine",
+    UI_BackNine_Desc = "You were out golfing with the boys when everything went sideways. Tim stepped into the treeline to take a piss and never came back. You hopped in the cart to go look for him, only to realize the world isn't the same anymore.",
+}
